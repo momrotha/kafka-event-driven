@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: producer
+
+
+logging:
+  level:
+    org.apache.kafka: INFO
+    org.springframework.kafka: INFO
+    co.istad.consumer: DEBUG
+server:
+  port: 8081

@@ -1,0 +1,4 @@
+rootProject.name = 'spring-kafka'
+include("kafka-events")
+include("producer")
+include("consumer")
